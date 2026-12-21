@@ -71,7 +71,7 @@ textarea{resize:vertical;min-height:84px}
 <script>
 "use strict";
 /* PEGA AQUÍ la URL de tu Apps Script (termina en /exec). Si queda vacía, la página funciona en modo de prueba. */
-const API='';
+const API='https://script.google.com/macros/s/AKfycbywVoLcnBOklgTURVoJ6J2y_invsvi1Ng1x4y9kedkGxBJCAT7kX4P5WvDVABO22ox1/exec';
 const K=API?'lum_c':'lum_r';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
